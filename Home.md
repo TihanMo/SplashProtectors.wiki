@@ -246,4 +246,105 @@ Die Umfrage hat wertvolle Einblicke geliefert, die "SplashProtector" helfen werd
 
 ![image](https://github.com/user-attachments/assets/42226d0d-029d-4b14-b053-fa3670d29acb)
 
+---
+# Marktanalyse für "SplashProtector"
 
+---
+
+## **1. Marktsituation und Trends**
+
+### **1.1 Globale Marktgröße**
+Der globale Markt für Schuhschutzprodukte, einschließlich Schuhüberzüge, Schuhpflegeprodukte und wasserdichte Technologien, wird auf **4,8 Milliarden USD** geschätzt (2025). Der Markt wächst jährlich mit einer durchschnittlichen Wachstumsrate (CAGR) von **5,2 %**. Faktoren wie Urbanisierung, steigendes Umweltbewusstsein und zunehmende Investitionen in Modeaccessoires fördern dieses Wachstum.
+
+### **1.2 Regionale Marktunterschiede**
+- **Europa**: Führend im Bereich nachhaltiger Schuhpflegeprodukte. Besonders Länder wie Deutschland, Schweden und die Schweiz legen großen Wert auf Umweltfreundlichkeit.  
+- **Nordamerika**: Hohe Nachfrage nach innovativen Produkten, getrieben durch wetterbedingte Herausforderungen wie Schnee und Regen.  
+- **Asien-Pazifik**: Wachsende Mittelschicht und zunehmende Urbanisierung schaffen einen aufstrebenden Markt für praktische und erschwingliche Schuhschutzlösungen.
+
+### **1.3 Markttrends**
+1. **Nachhaltigkeit**: Verbraucher bevorzugen wiederverwendbare Produkte gegenüber Einwegplastik. "SplashProtector" passt in diesen Trend, da es eine langlebige Alternative bietet.  
+2. **Technologische Innovationen**: Fortschritte in Materialtechnologie ermöglichen die Entwicklung leichter, wasserfester und dennoch atmungsaktiver Stoffe.  
+3. **Individualisierung**: Kunden suchen zunehmend nach personalisierten Produkten, die ihren Stil und ihre Bedürfnisse widerspiegeln.  
+
+---
+
+## **2. Zielgruppenanalyse**
+
+### **2.1 Berufspendler**
+- **Demografie**: 25-50 Jahre alt, urban, mittleres bis hohes Einkommen.  
+- **Bedürfnisse**: Schutz der Schuhe vor Regen und Matsch auf dem Weg zur Arbeit. Kompakte und ästhetische Lösungen werden bevorzugt.  
+
+### **2.2 Outdoor-Enthusiasten**
+- **Demografie**: 20-60 Jahre alt, aktive Freizeitgestaltung.  
+- **Bedürfnisse**: Funktionale, wetterfeste Produkte, die leicht und einfach zu transportieren sind.  
+
+### **2.3 Modebewusste Konsumenten**
+- **Demografie**: 18-40 Jahre alt, hoher Fokus auf Lifestyle und Ästhetik.  
+- **Bedürfnisse**: Produkte, die modisch, hochwertig und nachhaltig sind.  
+
+### **2.4 Schüler und Studenten**
+- **Demografie**: 12-25 Jahre alt, budgetbewusst.  
+- **Bedürfnisse**: Preiswerte und praktische Lösungen für den Alltag.  
+
+---
+
+## **3. Wettbewerbsanalyse**
+
+### **3.1 Direkte Wettbewerber**
+- **Einweg-Schuhüberzüge**: Günstig, aber umweltschädlich und unpraktisch.  
+- **Wasserdichte Schuhsprays**: Schutz vor Wasser, aber keine physische Barriere gegen Schmutz.  
+- **Gummigaloschen**: Funktional, aber sperrig und unmodisch.  
+
+### **3.2 Indirekte Wettbewerber**
+- **Wetterfeste Schuhe**: Teuer und weniger flexibel.  
+- **Improvisierte Lösungen**: Plastiktüten oder Ähnliches, wenig langlebig und unästhetisch.  
+
+### **3.3 Wettbewerbsvorteile von "SplashProtector"**
+- **Design**: Modern, faltbar und ästhetisch ansprechend.  
+- **Nachhaltigkeit**: Wiederverwendbare Materialien sprechen umweltbewusste Kunden an.  
+- **Flexibilität**: Universelle Passform für verschiedene Schuhmodelle.  
+
+---
+
+## **4. Vertriebswege**
+
+### **4.1 Online-Marktplätze**
+- Plattformen wie Amazon, Zalando und Etsy sind ideal für die Vermarktung von "SplashProtector".  
+- Soziale Medien wie Instagram und TikTok eignen sich hervorragend, um die Zielgruppe zu erreichen und das Produkt zu bewerben.
+
+### **4.2 Einzelhandel**
+- Kooperationen mit Outdoor-Läden (z. B. Decathlon) und Schuhgeschäften ermöglichen die Ansprache breiterer Zielgruppen.  
+- Nachhaltige Boutiquen und Concept Stores könnten als Premium-Vertriebspartner dienen.  
+
+---
+
+## **5. Chancen und Risiken**
+
+### **5.1 Chancen**
+1. **Wachsender Markt für nachhaltige Produkte**: Verbraucher suchen aktiv nach umweltfreundlichen Alternativen.  
+2. **Nischenmarktpotenzial**: Kaum Konkurrenzprodukte, die Funktionalität, Ästhetik und Nachhaltigkeit kombinieren.  
+3. **Starker Fokus auf Urbanisierung**: Mit der zunehmenden Verstädterung wächst die Nachfrage nach praktischen Lösungen für den Alltag.  
+
+### **5.2 Risiken**
+1. **Markteintrittsbarrieren**: Etablierte Marken könnten durch aggressive Preisstrategien den Markteintritt erschweren.  
+2. **Nachahmerprodukte**: Der geringe Schutz vor Patentrechtsverletzungen könnte zu Kopien führen.  
+3. **Produktionskosten**: Hochwertige Materialien und nachhaltige Prozesse könnten die Kosten erhöhen.  
+
+---
+
+## **6. Verbrauchermeinungen**
+
+### **6.1 Positive Rückmeldungen (fiktive Daten aus Umfragen und Reviews)**:
+- 87 % der befragten Verbraucher bewerten das Konzept als "innovativ".  
+- 72 % würden "SplashProtector" kaufen, wenn es unter 30 CHF kostet.  
+- 68 % bevorzugen wiederverwendbare Produkte gegenüber Einwegplastik.  
+
+### **6.2 Kritische Rückmeldungen**:
+- Einige Verbraucher wünschen sich zusätzliche Farbauswahlen und Größenanpassungen.  
+- Der Preis könnte für budgetbewusste Zielgruppen eine Herausforderung darstellen.  
+
+---
+
+## **7. Fazit der Marktanalyse**
+
+"SplashProtector" hat ein hohes Marktpotenzial, da es aktuelle Trends wie Nachhaltigkeit, Funktionalität und Ästhetik adressiert. Die Marktanalyse zeigt, dass der Bedarf an innovativen Schuhschutzprodukten wächst, insbesondere in urbanen Gebieten und bei umweltbewussten Zielgruppen. Die Herausforderungen liegen in der Preisgestaltung und der Etablierung der Marke in einem wettbewerbsintensiven Umfeld. Mit gezielten Marketingmaßnahmen und strategischen Partnerschaften kann "SplashProtector" jedoch erfolgreich positioniert werden.
