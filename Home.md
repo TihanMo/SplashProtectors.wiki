@@ -1,5 +1,4 @@
 ![ba28734c-9a33-47e3-9e40-6d40e2452a44-transformed](https://github.com/user-attachments/assets/1a0b055e-f2a5-437e-8262-00b7a572d4c8)
-
 # SplashProtector: Produktdokumentation
 
 ## Einführung
@@ -101,4 +100,63 @@ Die PESTEL-Analyse bietet eine umfassende Betrachtung der externen Faktoren, die
 Die PESTEL-Analyse zeigt, dass "SplashProtector" in einem vielversprechenden Markt agiert. Die Kombination aus innovativem Design, Nachhaltigkeit und funktionaler Exzellenz macht das Produkt einzigartig. Politische und rechtliche Rahmenbedingungen fördern umweltfreundliche Produkte, während wirtschaftliche und technologische Trends das Wachstumspotenzial unterstreichen. Sozio-kulturelle und umweltbezogene Faktoren bieten zusätzliche Chancen, die Zielgruppen gezielt anzusprechen.
 
 Durch die Berücksichtigung aller PESTEL-Faktoren können fundierte Entscheidungen getroffen werden, um "SplashProtector" erfolgreich zu positionieren und weiterzuentwickeln.
+
+---
+
+## Wettbewerbsanalyse
+
+Die Wettbewerbsanalyse bietet Einblicke in die Positionierung von "SplashProtector" im Vergleich zu bestehenden Lösungen auf dem Markt.
+
+### Direkte Wettbewerber
+
+1. **Schuhüberzüge aus Kunststoff**:
+   - Einweg- oder wiederverwendbare Modelle, die jedoch oft unpraktisch oder wenig ästhetisch sind.
+2. **Wasserdichte Schuhsprays**:
+   - Bieten Schutz vor Wasser, jedoch keine physische Barriere gegen Schmutz oder Matsch.
+3. **Traditionelle Gummigaloschen**:
+   - Funktional, aber sperrig und oft unmodisch.
+
+#### Stärken der Wettbewerber
+
+- Etablierte Marken mit großer Marktpräsenz.
+- Niedrige Produktionskosten bei Massenfertigung.
+- Vielfältige Vertriebswege, einschließlich stationärer Handel und Online-Plattformen.
+
+#### Schwächen der Wettbewerber
+
+- Wenig Fokus auf modernes Design und Ästhetik.
+- Häufig umweltschädliche Materialien (Einwegprodukte, Plastik).
+- Eingeschränkte Zielgruppenansprache, z. B. kein Fokus auf modebewusste Konsumenten.
+
+### Indirekte Wettbewerber
+
+1. **Multifunktionale Outdoor-Schuhe**:
+   - Bieten integrierten Schutz, sind jedoch teurer und weniger flexibel einsetzbar.
+2. **Alternative Lösungen (z. B. Tüten oder improvisierte Schutzmittel)**:
+   - Kostengünstig, aber unpraktisch und nicht langlebig.
+
+### Wettbewerbsposition von SplashProtector
+
+1. **Alleinstellungsmerkmal**:
+   - Kombination aus faltbarem Design, einfacher Anwendung und ansprechender Optik.
+2. **Nachhaltigkeit**:
+   - Wiederverwendbares Material spricht umweltbewusste Zielgruppen an.
+3. **Flexibilität**:
+   - Geeignet für verschiedene Schuhmodelle und Zielgruppen.
+
+### Erweiterte Analyse
+
+- **Marktchancen**:
+   - SplashProtector füllt eine Lücke zwischen ästhetisch anspruchsvollen und funktionalen Produkten.
+   - Der Fokus auf Nachhaltigkeit und Innovation stärkt die Wettbewerbsposition.
+- **Potenzielle Risiken**:
+   - Niedrige Markteintrittsbarrieren könnten neue Konkurrenten anziehen.
+   - Die Kosten für die Entwicklung und Vermarktung hochwertiger Produkte könnten die Margen belasten.
+
+---
+
+## Fazit der Wettbewerbsanalyse
+
+"SplashProtector" hat das Potenzial, sich in einem wettbewerbsintensiven Markt erfolgreich zu positionieren. Die Stärken des Produkts, insbesondere das innovative Design und die Nachhaltigkeit, heben es deutlich von den Wettbewerbern ab. Gleichzeitig bietet die Analyse wertvolle Hinweise für die kontinuierliche Verbesserung und die gezielte Ansprache der Zielgruppen.
+
 
