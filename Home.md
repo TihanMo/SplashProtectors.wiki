@@ -23,7 +23,7 @@ Die Zielgruppen von "SplashProtector" umfassen:
 
 ---
 
-## PESTEL-Analyse
+# PESTEL-Analyse
 
 Die PESTEL-Analyse bietet eine umfassende Betrachtung der externen Faktoren, die die Entwicklung und Vermarktung von "SplashProtector" beeinflussen können.
 
@@ -103,7 +103,7 @@ Durch die Berücksichtigung aller PESTEL-Faktoren können fundierte Entscheidung
 
 ---
 
-## Wettbewerbsanalyse
+# Wettbewerbsanalyse
 
 Die Wettbewerbsanalyse bietet Einblicke in die Positionierung von "SplashProtector" im Vergleich zu bestehenden Lösungen auf dem Markt.
 
@@ -159,7 +159,7 @@ Die Wettbewerbsanalyse bietet Einblicke in die Positionierung von "SplashProtect
 
 "SplashProtector" hat das Potenzial, sich in einem wettbewerbsintensiven Markt erfolgreich zu positionieren. Die Stärken des Produkts, insbesondere das innovative Design und die Nachhaltigkeit, heben es deutlich von den Wettbewerbern ab. Gleichzeitig bietet die Analyse wertvolle Hinweise für die kontinuierliche Verbesserung und die gezielte Ansprache der Zielgruppen.
 
-#### Ziel der Umfrage
+# Umfrage
 Die Umfrage wurde durchgeführt, um wertvolle Einblicke in die Wahrnehmung und Akzeptanz des innovativen Produkts "SplashProtector" zu gewinnen. Ziel war es, Feedback von potenziellen Kunden zu sammeln, um die Produktentwicklung zu optimieren, die Marketingstrategie zu verfeinern und die Bedürfnisse der Zielgruppen besser zu verstehen.
 
 #### Methodik
