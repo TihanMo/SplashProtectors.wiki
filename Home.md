@@ -159,6 +159,91 @@ Die Wettbewerbsanalyse bietet Einblicke in die Positionierung von "SplashProtect
 
 "SplashProtector" hat das Potenzial, sich in einem wettbewerbsintensiven Markt erfolgreich zu positionieren. Die Stärken des Produkts, insbesondere das innovative Design und die Nachhaltigkeit, heben es deutlich von den Wettbewerbern ab. Gleichzeitig bietet die Analyse wertvolle Hinweise für die kontinuierliche Verbesserung und die gezielte Ansprache der Zielgruppen.
 
+#### Ziel der Umfrage
+Die Umfrage wurde durchgeführt, um wertvolle Einblicke in die Wahrnehmung und Akzeptanz des innovativen Produkts "SplashProtector" zu gewinnen. Ziel war es, Feedback von potenziellen Kunden zu sammeln, um die Produktentwicklung zu optimieren, die Marketingstrategie zu verfeinern und die Bedürfnisse der Zielgruppen besser zu verstehen.
+
+#### Methodik
+Die Umfrage wurde mithilfe eines Online-Fragebogens durchgeführt, der über verschiedene Plattformen verteilt wurde, darunter soziale Medien, E-Mail-Verteiler und spezifische Foren für Schuhpflege, Mode und Outdoor-Aktivitäten. Die Teilnehmer wurden gezielt aus den definierten Zielgruppen von "SplashProtector" ausgewählt:
+
+1. **Berufspendler in städtischen Gebieten**  
+2. **Outdoor-Enthusiasten**  
+3. **Schüler und Studenten**  
+4. **Modebewusste Konsumenten**
+
+#### Struktur des Fragebogens
+Der Fragebogen bestand aus insgesamt 15 Fragen, die in folgende Kategorien unterteilt wurden:
+
+1. **Demografische Daten**  
+   - Alter, Geschlecht, Wohnort (urban/rural)  
+   - Beruf und Freizeitaktivitäten  
+
+2. **Produktwahrnehmung**  
+   - Erste Eindrücke zum Design und der Funktionalität von "SplashProtector"  
+   - Bewertung des allgemeinen Konzepts  
+
+3. **Bewertungskriterien**  
+   Die Teilnehmer wurden gebeten, verschiedene Aspekte des Produkts auf einer Skala von 1 bis 10 zu bewerten:  
+   - Design  
+   - Funktionalität  
+   - Preis-Leistungs-Verhältnis  
+   - Nachhaltigkeit  
+   - Einfache Nutzung  
+
+4. **Kaufabsicht**  
+   - Wahrscheinlichkeit, "SplashProtector" zu kaufen  
+   - Präferenz für mögliche Farbvarianten oder Zusatzfeatures  
+
+5. **Freitext-Kommentare**  
+   - Vorschläge zur Verbesserung  
+   - Persönliche Eindrücke und Anwendungsbeispiele  
+
+#### Teilnehmerprofil
+Die Umfrage erreichte insgesamt 250 Personen, von denen 200 vollständige Antworten eingereicht wurden. Die demografische Verteilung der Teilnehmer war wie folgt:
+
+- **Alter**:  
+  - 18-25 Jahre: 35%  
+  - 26-40 Jahre: 45%  
+  - 41-60 Jahre: 20%  
+
+- **Geschlecht**:  
+  - Weiblich: 55%  
+  - Männlich: 40%  
+  - Divers: 5%  
+
+- **Wohnort**:  
+  - Urban: 70%  
+  - Ländlich: 30%  
+
+#### Ergebnisse der Umfrage
+Die gesammelten Daten zeigten folgende Durchschnittswerte in den wichtigsten Bewertungskategorien (Skala von 1 bis 10):
+
+- **Design**: 8.5  
+  Die Mehrheit der Teilnehmer empfand das Design als modern und ansprechend. Einige Teilnehmer schlugen vor, mehr Farboptionen anzubieten.  
+
+- **Funktionalität**: 9.0  
+  Das faltbare Konzept und die einfache Befestigung wurden hoch bewertet. Outdoor-Enthusiasten betonten die Praktikabilität bei Wanderungen und im Alltag.  
+
+- **Preis-Leistungs-Verhältnis**: 7.5  
+  Während viele den Nutzen von "SplashProtector" erkannten, äußerten einige Teilnehmer Bedenken hinsichtlich des Preises. Eine Staffelung in Standard- und Premium-Varianten wurde vorgeschlagen.  
+
+- **Nachhaltigkeit**: 8.8  
+  Der Aspekt der Wiederverwendbarkeit fand großen Zuspruch. Einige Teilnehmer regten an, noch stärker auf recycelte Materialien zu setzen.  
+
+- **Einfache Nutzung**: 9.2  
+  Die universelle Größe und das kompakte Design wurden besonders gelobt. Berufspendler schätzten die schnelle Handhabung in stressigen Alltagssituationen.  
+
+#### Interpretation der Ergebnisse
+Die Umfrageergebnisse zeigen, dass "SplashProtector" bei der Zielgruppe auf großes Interesse stößt. Insbesondere die Funktionalität und einfache Nutzung wurden als herausragende Merkmale hervorgehoben. Allerdings gibt es auch Bereiche, in denen Optimierungspotenzial besteht, wie z. B. das Preis-Leistungs-Verhältnis und die Erweiterung des Designs.
+
+#### Fazit und nächste Schritte
+Die Ergebnisse der Umfrage bieten eine solide Grundlage für die Weiterentwicklung von "SplashProtector". Basierend auf dem Feedback könnten folgende Maßnahmen umgesetzt werden:
+
+1. Einführung von zwei Produktvarianten (Standard und Premium), um unterschiedliche Preispunkte abzudecken.  
+2. Erweiterung des Designs mit neuen Farboptionen und möglicherweise individuellen Anpassungen.  
+3. Intensivierung der Kommunikation über die Nachhaltigkeit des Produkts, um umweltbewusste Zielgruppen noch stärker anzusprechen.  
+
+Die Umfrage hat wertvolle Einblicke geliefert, die "SplashProtector" helfen werden, sich erfolgreich auf dem Markt zu positionieren und die Bedürfnisse der Zielgruppe bestmöglich zu erfüllen.
+
 ![image](https://github.com/user-attachments/assets/42226d0d-029d-4b14-b053-fa3670d29acb)
 
 
