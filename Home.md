@@ -363,6 +363,37 @@ Jahr 3 | 50'000 | 1'995'000
 </body>
 </html>
 
+---
+
+# SWOT-Analyse
+
+### **Stärken (Strengths)**  
+- **Innovatives Produktdesign:** Einzigartiges faltbares Design, das sich von herkömmlichen Schuhschutzlösungen abhebt.  
+- **Nachhaltigkeit:** Wiederverwendbare Materialien sprechen umweltbewusste Konsumenten an.  
+- **Breite Zielgruppenansprache:** Geeignet für Berufspendler, Outdoor-Enthusiasten und modebewusste Menschen.  
+- **Einfache Handhabung:** Leicht anzubringen und zu verstauen, ideal für den Alltag.  
+- **Preis-Leistungs-Verhältnis:** Mit einem Verkaufspreis von 39,90 CHF attraktiv für ein breites Publikum.  
+
+### **Schwächen (Weaknesses)**  
+- **Markenbekanntheit:** Als neues Produkt ist die Marke noch wenig etabliert.  
+- **Produktionskosten:** Hochwertige Materialien könnten die Margen belasten.  
+- **Eingeschränkte Vertriebswege:** Aktuell begrenzte Verfügbarkeit in stationären Geschäften.  
+- **Saisonalität:** Höhere Nachfrage nur in regenreichen Jahreszeiten.  
+
+### **Chancen (Opportunities)**  
+- **Wachsender Nachhaltigkeitstrend:** Verbraucher suchen aktiv nach umweltfreundlichen Alternativen zu Einwegprodukten.  
+- **Erweiterung des Produktportfolios:** Entwicklung von zusätzlichen Größen, Farben oder Premium-Versionen.  
+- **Neue Vertriebskanäle:** Kooperationen mit Online-Händlern oder Modegeschäften könnten die Reichweite erhöhen.  
+- **Urbanisierung:** Steigende Zahl von Stadtbewohnern, die praktische Lösungen für ihren Alltag suchen.  
+- **Klimawandel:** Zunehmende Wetterextreme fördern die Nachfrage nach Schutzprodukten.  
+
+### **Risiken (Threats)**  
+- **Markteintritt neuer Wettbewerber:** Geringe Markteintrittsbarrieren könnten Nachahmerprodukte fördern.  
+- **Preisempfindlichkeit der Kunden:** Höhere Preise könnten Kunden abschrecken, insbesondere im Vergleich zu Einwegüberzügen.  
+- **Regulatorische Änderungen:** Strengere Umweltauflagen könnten die Produktionskosten erhöhen.  
+- **Wirtschaftliche Unsicherheiten:** Inflation oder Rezession könnten die Kaufkraft der Zielgruppe beeinflussen.  
+- **Abhängigkeit von Lieferketten:** Lieferverzögerungen oder Materialengpässe könnten die Produktion beeinträchtigen.  
+
 
 
 
