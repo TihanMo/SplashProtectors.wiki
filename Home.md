@@ -348,3 +348,21 @@ Der globale Markt für Schuhschutzprodukte, einschließlich Schuhüberzüge, Sch
 ## **7. Fazit der Marktanalyse**
 
 "SplashProtector" hat ein hohes Marktpotenzial, da es aktuelle Trends wie Nachhaltigkeit, Funktionalität und Ästhetik adressiert. Die Marktanalyse zeigt, dass der Bedarf an innovativen Schuhschutzprodukten wächst, insbesondere in urbanen Gebieten und bei umweltbewussten Zielgruppen. Die Herausforderungen liegen in der Preisgestaltung und der Etablierung der Marke in einem wettbewerbsintensiven Umfeld. Mit gezielten Marketingmaßnahmen und strategischen Partnerschaften kann "SplashProtector" jedoch erfolgreich positioniert werden.
+
+---
+<html>
+<body>
+<!--StartFragment--><h2><strong>1. Verkaufsprognosen</strong></h2><h3><strong>1.1 Absatzprognosen (Jahr 1–3)</strong></h3><ul><li><strong>Jahr 1</strong>: Einführung und Marktdurchdringung<ul><li>Erwarteter Absatz: 10'000 Einheiten</li></ul></li><li><strong>Jahr 2</strong>: Wachstum durch Marketing und Mundpropaganda<ul><li>Erwarteter Absatz: 25'000 Einheiten</li></ul></li><li><strong>Jahr 3</strong>: Expansion in weitere Märkte<ul><li>Erwarteter Absatz: 50'000 Einheiten</li></ul></li></ul><h3><strong>1.2 Umsatzberechnung</strong></h3><p>Der Verkaufspreis pro Einheit beträgt <strong>39.90 CHF</strong>.</p>
+Jahr | Absatz (Einheiten) | Umsatz (CHF)
+-- | -- | --
+Jahr 1 | 10'000 | 399'000
+Jahr 2 | 25'000 | 997'500
+Jahr 3 | 50'000 | 1'995'000
+
+<hr><h2><strong>4. Break-Even-Analyse</strong></h2><h3><strong>4.1 Break-Even-Point (BEP)</strong></h3><p>Der Break-Even-Point gibt an, wie viele Einheiten verkauft werden müssen, um die Kosten zu decken.</p><ul><li><strong>Fixkosten</strong>: 120'000 CHF</li><li><strong>Variable Kosten pro Einheit</strong>: 14 CHF</li><li><strong>Verkaufspreis pro Einheit</strong>: 39.90 CHF</li><li><strong>Deckungsbeitrag pro Einheit</strong>: 39.90 CHF - 14 CHF = 25.90 CHF</li></ul><p><strong>BEP (Einheiten) = Fixkosten / Deckungsbeitrag pro Einheit</strong><br><strong>BEP = 120'000 CHF / 25.90 CHF ≈ 4'633 Einheiten</strong></p><p>Das Unternehmen erreicht den Break-Even-Point bei einem Absatz von ca. <strong>4'633 Einheiten</strong>.</p><hr><h2><strong>5. Rentabilitätskennzahlen</strong></h2><h3><strong>5.1 Return on Investment (ROI)</strong></h3><p>Der ROI misst die Rentabilität des investierten Kapitals.</p><ul><li><p><strong>Gesamtkosten Jahr 1</strong>: 310'000 CHF</p></li><li><p><strong>Gewinn Jahr 1</strong>: 89'000 CHF</p></li><li><p><strong>ROI Jahr 1</strong> = (Gewinn / Gesamtkosten) × 100 = (89'000 / 310'000) × 100 ≈ <strong>28.7 %</strong></p></li><li><p><strong>Gesamtkosten Jahr 3</strong>: 920'000 CHF</p></li><li><p><strong>Gewinn Jahr 3</strong>: 1'075'000 CHF</p></li><li><p><strong>ROI Jahr 3</strong> = (1'075'000 / 920'000) × 100 ≈ <strong>116.8 %</strong></p></li></ul><hr><h2><strong>6. Langfristige Erfolgsprognose</strong></h2><h3><strong>6.1 Marktexpansion</strong></h3><ul><li>In den Jahren 4 und 5 wird eine geografische Expansion in Märkte wie Asien und Südamerika angestrebt.</li><li>Geplante Absatzsteigerung um <strong>50 % jährlich</strong> nach Jahr 3.</li></ul><h3><strong>6.2 Produktdiversifikation</strong></h3><ul><li>Einführung von Premium-Varianten (z. B. maßgeschneiderte Designs, erweiterte Farben).</li><li>Preissteigerung auf <strong>49.90 CHF</strong> für Premium-Produkte.</li></ul><hr><h2><strong>7. Fazit</strong></h2><p>Die finanzielle Erfolgsmessung zeigt, dass "SplashProtector" ein nachhaltiges Geschäftsmodell darstellt. Die Kombination aus einem wettbewerbsfähigen Verkaufspreis, niedrigen Produktionskosten und steigenden Absätzen führt zu einer hohen Gewinnmarge. Bereits im ersten Jahr kann das Unternehmen den Break-Even-Point erreichen. Langfristig bietet die Marktexpansion und Produktdiversifikation zusätzliches Wachstumspotenzial.</p><!--EndFragment-->
+</body>
+</html>
+
+
+
+
