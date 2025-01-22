@@ -370,6 +370,133 @@ Hier ist die SWOT-Analyse für den Rest der Dokumentation:
 
 ---
 
+## **Strategyzer**
+
+### **Value Proposition Canvas**
+
+Die Value Proposition Canvas dient dazu, den Mehrwert von "SplashProtector" für die Zielgruppen klar zu definieren und sicherzustellen, dass Produkt und Kundenerwartungen aufeinander abgestimmt sind.
+
+![grafik](https://github.com/user-attachments/assets/cb8c36ae-b9ef-4c80-8612-fd3a86d67001)
 
 
+#### **1. Customer Segment**
 
+- **Customer Jobs:**
+  - Schuhe trocken und sauber halten, unabhängig vom Wetter.
+  - Komfortabel und stressfrei unterwegs sein.
+  - Schuhe vor langfristigen Schäden bewahren (z. B. durch Feuchtigkeit).
+
+- **Gains:**
+  - Praktisch und einfach anzuwenden.
+  - Stilvolles Design, das zur Kleidung passt.
+  - Umweltfreundliche Lösung im Vergleich zu Einweg-Schuhüberzügen.
+
+- **Pains:**
+  - Nässe und Schmutz ruinieren Schuhe.
+  - Unbequeme oder hässliche Schutzprodukte.
+  - Unpraktische und schwer transportierbare Alternativen.
+
+#### **2. Value Proposition**
+
+- **Products and Services:**
+  - "SplashProtector" – faltbarer Mini-Regenschirm für Schuhe.
+  - Stilvolles, nachhaltiges Design, das zu verschiedenen Outfits passt.
+
+- **Gain Creators:**
+  - Einfach zu transportieren (faltbar, leicht, kompakt).
+  - Modische Farben und Designs verfügbar.
+  - Wiederverwendbar, langlebig und umweltfreundlich.
+
+- **Pain Relievers:**
+  - Effektiver Schutz vor Wasser, Matsch und Spritzwasser.
+  - Schnell anzubringen und zu entfernen.
+  - Anpassbar für verschiedene Schuhgrößen und -formen.
+
+---
+
+### **Business Model Canvas**
+
+Der Business Model Canvas bietet eine umfassende Übersicht über die zentralen Bausteine des Geschäftsmodells von "SplashProtector".
+
+![grafik](https://github.com/user-attachments/assets/3a98af6f-2e48-4f59-a36a-55503d3679b4)
+
+
+#### **1. Kundensegmente**
+- Berufspendler in städtischen Gebieten: Menschen, die oft schlechtem Wetter ausgesetzt sind und ihre Schuhe schützen möchten. Sie schätzen einfache, portable Lösungen, die sowohl funktional als auch ästhetisch ansprechend sind.
+- Outdoor-Enthusiasten: Personen, die Wert auf praktische und robuste Produkte legen, um ihre Schuhe bei Aktivitäten wie Wandern oder Camping zu schützen. Sie suchen langlebige und anpassbare Lösungen.
+- Schüler und Studenten: Junge, aktive Menschen, die eine preiswerte und stylische Lösung suchen. Diese Zielgruppe legt Wert auf leichte Transportierbarkeit und coole Designs.
+- Modebewusste Personen: Kunden, die sich für modische Accessoires interessieren und gleichzeitig ihre Schuhe in perfektem Zustand halten wollen. Sie erwarten eine breite Palette an Farben und Stilen, die zu ihrem individuellen Look passen.
+
+#### **2. Wertangebote**
+- Stilvoller und effektiver Schutz für Schuhe bei schlechtem Wetter.
+- Nachhaltige Alternative zu Einweg-Produkten.
+- Anpassbares Design für unterschiedliche Schuhgrößen und -formen.
+
+#### **3. Kanäle**
+- **Online-Shop:** Eigene Website, Plattformen wie Amazon und Etsy.
+- **Einzelhandel:** Vertrieb über Outdoor-Shops, Schuhgeschäfte und modische Boutiquen.
+- **Direktvertrieb:** Präsentation auf Messen, Pop-up-Stores und anderen Events.
+
+#### **4. Kundenbeziehungen**
+- **Interaktive Kommunikation:** Social-Media-Plattformen zur direkten Kundenansprache.
+- **Personalisierte Updates:** Newsletter mit Informationen über neue Produkte und Sonderangebote.
+- **After-Sales-Support:** Kundenservice für Fragen und Sonderanpassungen.
+
+#### **5. Einnahmequellen**
+- Direktverkauf: Verkauf über Online- und Einzelhandelskanäle.
+- Abonnement-Modelle: Regelmäßige Lieferung neuer Designs oder limitierter Editionen.
+- Zusatzverkäufe: Zubehör wie Schutzetuis oder Reinigungsmittel für den "SplashProtector".
+
+#### **6. Schlüsselressourcen**
+- **Design-Team:** Entwicklung innovativer und modischer Lösungen.
+- **Produktionskapazitäten:** Nachhaltige Materialien und effiziente Fertigung.
+- **Vertriebsnetzwerk:** Kooperation mit Einzelhändlern und Online-Marktplätzen.
+
+#### **7. Schlüsselaktivitäten**
+- **Produktentwicklung:** Verbesserung der Funktionalität und Ästhetik.
+- **Marketing:** Aufbau einer starken Markenidentität und Kampagnen für verschiedene Zielgruppen.
+- **Logistik:** Effiziente Produktion und weltweiter Versand.
+
+#### **8. Schlüsselpartnerschaften**
+- **Materiallieferanten:** Sicherstellung hochwertiger, umweltfreundlicher Rohstoffe.
+- **Logistikdienstleister:** Zuverlässige und schnelle Lieferung an Kunden.
+- **Markenbotschafter:** Kooperation mit Influencern und Branchenexperten.
+
+#### **9. Kostenstruktur**
+- **Produktentwicklung:** Kosten für Forschung, Design und Tests.
+- **Produktion:** Material- und Fertigungskosten.
+- **Marketing:** Werbekampagnen und Social-Media-Management.
+- **Vertrieb:** Gebühren für Marktplätze und Einzelhandelskanäle.
+
+---
+
+### **St. Galler Business Model Navigator**
+
+Der St. Galler Business Model Navigator bietet eine systematische Methode zur Auswahl geeigneter Geschäftsmodelle aus 55 etablierten Mustern. Für "SplashProtector" wurde das Modell **Direct Selling** ausgewählt.
+
+#### **Wahl des Modells: Direct Selling**
+
+Das Direct Selling-Modell zeichnet sich durch den direkten Vertrieb an Endkunden ohne Zwischenhändler aus. Dies ermöglicht eine engere Kundenbindung und höhere Margen. Für "SplashProtector" bietet dieses Modell folgende Vorteile:
+
+- **Effektive Kundenansprache:** Direkter Kontakt mit Kunden erlaubt es, individuelles Feedback einzuholen und auf spezifische Bedürfnisse einzugehen.
+- **Kostenreduktion:** Wegfall von Zwischenhändlern reduziert Vertriebskosten und ermöglicht wettbewerbsfähige Preise.
+- **Markenkontrolle:** Direkte Verkaufsplattformen wie ein eigener Online-Shop gewährleisten volle Kontrolle über die Markenpräsentation und das Einkaufserlebnis.
+
+#### **Implementierung von Direct Selling**
+
+- **Kanäle:**
+  - Eigene Website mit integriertem Online-Shop, optimiert für mobile Geräte.
+  - Social-Media-Plattformen wie Instagram und Facebook, kombiniert mit gezielten Werbeanzeigen für direktes Kundenengagement.
+  - Pop-up-Stores und Events in urbanen Zentren, um den Kontakt mit der Zielgruppe zu intensivieren.
+
+- **Kundenbeziehungen:**
+  - Aufbau einer Community durch interaktive Social-Media-Kampagnen und exklusive Inhalte.
+  - Personalisierte Angebote basierend auf Kundenpräferenzen, wie Rabattcodes für wiederholte Einkäufe.
+  - Direkter Kundensupport über Live-Chats und Chatbots, um Fragen sofort zu beantworten.
+
+- **Herausforderungen:**
+  - Aufbau und Pflege einer leistungsstarken E-Commerce-Infrastruktur, einschließlich sicherer Zahlungsmethoden.
+  - Sicherstellung eines schnellen und zuverlässigen Versands durch Partnerschaften mit Logistikunternehmen.
+  - Erhöhung der Sichtbarkeit in einem wettbewerbsintensiven Markt durch kontinuierliche Suchmaschinenoptimierung (SEO) und Online-Marketing.
+
+Mit der Entscheidung für Direct Selling kann "SplashProtector" eine starke, nachhaltige und kundenorientierte Vertriebsstrategie etablieren, die sowohl den Bedürfnissen der Kunden als auch den langfristigen Geschäftszielen entspricht.
